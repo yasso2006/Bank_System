@@ -1,0 +1,318 @@
+# depslib dependency file v1.0
+1766883978 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\colours.c
+	<stdio.h>
+	"colours.h"
+
+1766881882 c:\users\maged\desktop\folders\assignments\programming 1\final project\colours.h
+
+1766886572 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\search.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"bank.h"
+	"colours.h"
+
+1766839103 c:\users\maged\desktop\folders\assignments\programming 1\final project\search.h
+
+1766170347 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\withdraw.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	"search.h"
+	"colours.h"
+
+1766887398 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\main.c
+	<stdio.h>
+	<stdlib.h>
+	"bank.h"
+
+1766609420 c:\users\maged\desktop\folders\assignments\programming 1\final project\transactions.h
+	"search.h"
+
+1766886619 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\transactions.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"bank.h"
+	"colours.h"
+
+1766612060 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\addfunction.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	"search.h"
+	"account.h"
+
+1766612048 c:\users\maged\desktop\folders\assignments\programming 1\final project\account.h
+
+1766684672 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\change.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"search.h"
+	<ctype.h>
+
+1766700010 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\modify.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"search.h"
+	"colours.h"
+
+1766698222 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\bank.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"search.h"
+	"colours.h"
+
+1766709234 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\add-mod-change.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	"search.h"
+	"colours.h"
+
+1766887132 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\add-mod-change-del.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	"bank.h"
+	"colours.h"
+
+1766840786 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\delete multiple.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"colours.h"
+	"search.h"
+	<string.h>
+
+1766886509 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\login.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"colours.h"
+	"bank.h"
+	<ctype.h>
+
+1766842423 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\menu.c
+	<stdio.h>
+	<stdlib.h>
+	"colours.h"
+	"search.h"
+
+1766842427 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\continue.c
+	<stdio.h>
+	<stdlib.h>
+	"colours.h"
+	"search.h"
+
+1766856676 c:\users\maged\desktop\folders\assignments\programming 1\final project\bank.h
+
+1766838557 source:c:\users\administrator\downloads\final project\final project\colours.c
+	<stdio.h>
+	"colours.h"
+
+1766838562 c:\users\administrator\downloads\final project\final project\colours.h
+
+1766856676 source:c:\users\administrator\downloads\final project\final project\login.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"colours.h"
+	"bank.h"
+
+1766856676 c:\users\administrator\downloads\final project\final project\bank.h
+
+1766843181 source:c:\users\administrator\downloads\final project\final project\main.c
+	<stdio.h>
+	<stdlib.h>
+	"bank.h"
+
+1766857676 source:c:\users\administrator\downloads\final project\final project\search.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"bank.h"
+	"colours.h"
+
+1766857478 source:c:\users\administrator\downloads\final project\final project\transactions.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"bank.h"
+	"colours.h"
+
+1766858600 source:c:\users\administrator\downloads\final project\final project\add-mod-change-del.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	"bank.h"
+	"colours.h"
+
+1766857080 source:c:\users\administrator\downloads\final project\final project\sort.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	"bank.h"
+	"colours.h"
+
+1766856051 source:c:\users\administrator\downloads\final project\final project\load_save.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	"bank.h"
+	"colours.h"
+
+1766867715 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\load_save.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	"bank.h"
+	"colours.h"
+
+1766872382 source:c:\users\maged\desktop\folders\assignments\programming 1\final project\sort.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"bank.h"
+	"colours.h"
+
+1766890024 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\add-mod-change-del.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	"bank.h"
+	"colours.h"
+
+1766856676 c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\bank.h
+
+1766881882 c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\colours.h
+
+1766883978 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\colours.c
+	<stdio.h>
+	"colours.h"
+
+1766867715 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\load_save.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	"bank.h"
+	"colours.h"
+
+1766886509 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\login.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"colours.h"
+	"bank.h"
+	<ctype.h>
+
+1766886572 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\search.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"bank.h"
+	"colours.h"
+
+1766872382 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\sort.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"bank.h"
+	"colours.h"
+
+1766886619 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\transactions.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"bank.h"
+	"colours.h"
+
+1766887572 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (not working)\main.c
+	<stdio.h>
+	<stdlib.h>
+	"bank.h"
+
+1766917065 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\add-mod-change-del.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<time.h>
+	"bank.h"
+	"colours.h"
+
+1766856676 c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\bank.h
+
+1766881882 c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\colours.h
+
+1766883978 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\colours.c
+	<stdio.h>
+	"colours.h"
+
+1766867715 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\load_save.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	"bank.h"
+	"colours.h"
+
+1766886509 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\login.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"colours.h"
+	"bank.h"
+	<ctype.h>
+
+1766887572 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\main.c
+	<stdio.h>
+	<stdlib.h>
+	"bank.h"
+
+1766886572 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\search.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"bank.h"
+	"colours.h"
+
+1766872382 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\sort.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	"bank.h"
+	"colours.h"
+
+1766919102 source:c:\users\maged\desktop\folders\assignments\programming 1\final project (1)\transactions.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"bank.h"
+	"colours.h"
+

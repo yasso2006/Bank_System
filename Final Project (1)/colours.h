@@ -1,0 +1,15 @@
+//TEXT COLOUR
+void blue(void);
+void green(void);
+void red(void);
+void purple(void);
+void yellow(void);
+void black(void);
+void orange(void);
+void original(void);
+void cyan(void);
+void pink(void);
+void pale_green(void);
+//BACKGROUND COLOUR
+void cyan_bkgnd(void);
+void white_bkgnd(void);
